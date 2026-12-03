@@ -14,7 +14,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/20011002nimeth-9402s-projects/v0-portfolio-creation-pf](https://vercel.com/20011002nimeth-9402s-projects/v0-portfolio-creation-pf)**
+**[https://portfolio-ai-liard-gamma.vercel.app/](https://portfolio-ai-liard-gamma.vercel.app/)**
 
 ## Build your app
 
